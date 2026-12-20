@@ -1,0 +1,16 @@
+name = "hyphy-duality-synthesis-v4"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[[workflows]]
+name = "idea-synthesis"
+binding = "IDEA_WORKFLOW"
+class_name = "IdeaSynthesisWorkflow"
+
+[[workflows]]
+name = "sale-structure"
+binding = "SALE_WORKFLOW"
+class_name = "SaleStructureWorkflow"
+
+[ai]
+binding = "AI"
